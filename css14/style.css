@@ -1,0 +1,12 @@
+*{ 
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+div{
+    background: goldenrod;
+    height: 8000px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTYZY5IvWg5MWZa82mYYfn8ocO_ylVPdtUAA&s);
+      background-repeat: no-repeat;  /* qaytarishni oldinioladi  */
+      background-size: 100% 1000px;
+}

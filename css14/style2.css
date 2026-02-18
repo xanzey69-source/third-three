@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(75, 49, 170);
+}
+
+
+main img{
+    width: 300px;
+    height: 300px;
+    border-radius:10px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+    padding: 20px;
+}
+
+
+
+/* hover borganda boladigan hodisa */
+
+
+/* filter:blur */
+main img:nth-child(1){
+    filter: blur(8px);
+}
+
+
+main img:nth-child(1):hover{
+    filter: blur(0px);
+}
+/* filter:blur */
+
+
+
+/* filter:brightness */
+main img:nth-child(2){
+    filter: brightness(2.0);
+}
+
+
+main img:nth-child(2):hover{
+    filter: brightness(1);
+}
+/* filter:brightness */
+
+
+
+
+
+/* filter:contrast */
+main img:nth-child(3){
+    filter: contrast(200%);
+}
+
+
+main img:nth-child(3):hover{
+    filter: contrast(100%);
+}
+/* filter:contrast */
+
+
+
+
+/* filter:dropshadow */
+main img:nth-child(4){
+    filter: drop-shadow(0px 0px 50px red);
+}
+
+
+main img:nth-child(4):hover{
+    filter: drop-shadow(0px 0px 0px red) ;
+}
+/* filter:dropshadow */
+
+
+
+/* filter:grayscale */
+main img:nth-child(5){
+    filter: gra(100%) !important;
+}
+
+
+main img:nth-child(5):hover{
+    filter: grayscale(0%) ;
+}
+/* filter:grayscale */
+
+
+
+/* filter:huerotate */ 
+main img:nth-child(6){
+    filter: hue-rotate(120deg);
+}
+
+
+main img:nth-child(6):hover{
+    filter: hue-rotate(0deg);
+}
+/* filter:huerotate */ 
+
+
+
+
+/* filter:invert */
+main img:nth-child(7){
+    filter: invert(75%);
+}
+
+
+main img:nth-child(7):hover{
+    filter: invert(0%);
+}
+/* filter:invert */
+
+
+/* filter:opacity */
+main img:nth-child(8){
+    filter: opacity(.1);
+}
+
+
+main img:nth-child(8):hover{
+    filter: opacity(1);
+}
+/* filter:opacity */
+
+
+
+
+
+/* filter:saturate */
+main img:nth-child(9){
+    filter: saturate(4500%);
+}
+
+
+main img:nth-child(9):hover{
+    filter: saturate(100%);
+}
+/* filter:saturate */
